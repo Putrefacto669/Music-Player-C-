@@ -1,0 +1,33 @@
+# Build
+build/
+build/Debug/
+build/Release/
+build/CMakeFiles/
+build/*.vcxproj
+build/*.cmake
+build/CMakeCache.txt
+build/*.sln
+
+# IDE
+.vscode/
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+.idea/
+
+# Compiled
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# Temp
+*.tmp
+*.log
+Thumbs.db
